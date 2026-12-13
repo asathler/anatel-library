@@ -1,0 +1,41 @@
+{
+    "name": "asathler/anatel-library",
+    "description": "Library to emulate a framework conceiving functionalities to Anatel's PHP projects.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "anatel",
+        "library",
+        "php"
+    ],
+    "authors": [
+        {
+            "name": "Anderson Sathler Moreira Ribeiro",
+            "email": "asathler@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1"
+    },
+    "require-dev": {
+        "pestphp/pest": "^5.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "AnatelLibrary\\": "src/"
+        },
+        "files": [
+            "src/Functions.php"
+        ]
+    },
+    "scripts": {},
+    "scripts-aliases": {},
+    "scripts-descriptions": {},
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}
