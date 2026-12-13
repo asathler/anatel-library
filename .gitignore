@@ -1,6 +1,6 @@
 !.gitignore
 /.idea/
 /vendor/
-/src/Samples/.env
+/.env
 /playground.php
 /play.php
