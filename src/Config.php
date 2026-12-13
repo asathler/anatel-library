@@ -8,11 +8,9 @@ use Symfony\Component\Dotenv\Dotenv;
 
 final readonly class Config
 {
-    public function __construct(protected ?string $configFile = '')
+    public function __construct(string $configFile = '')
     {
-        if (empty($configFile)) {
-            $this->useDefaultEnv();
-        }
+        $configFile = !empty($configFile) ? $configFile : $this->useDefaultEnv();
 
         if (! file_exists($configFile)) {
             throw new \RuntimeException("The {$this->configFile} file not found.");
@@ -31,8 +29,8 @@ final readonly class Config
         return $_ENV;
     }
 
-    private function useDefaultEnv(): void
+    private function useDefaultEnv(): string
     {
-        $this->configFile = dirname(__DIR__, 2) . DIRECTORY_SEPARATOR . '.env';
+        return dirname(__DIR__, 2) . DIRECTORY_SEPARATOR . '.env';
     }
 }
