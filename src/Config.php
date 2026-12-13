@@ -6,7 +6,7 @@ namespace AnatelLibrary;
 
 use Symfony\Component\Dotenv\Dotenv;
 
-class Configuracao
+final readonly class Config
 {
     public function __construct(protected ?string $configFile = '')
     {
