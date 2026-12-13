@@ -11,7 +11,7 @@ class Configuracao
     public function __construct(protected ?string $configFile = '')
     {
         if (empty($configFile)) {
-            $this->configFile  = dirname(__DIR__, 2) . DIRECTORY_SEPARATOR . '.env';
+            $this->useDefaultEnv();
         }
 
         if (! file_exists($configFile)) {
@@ -21,13 +21,18 @@ class Configuracao
         (new Dotenv())->load($configFile);
     }
 
-    public function var($chave)
+    public function var($key): mixed
     {
-        return $_ENV[$chave];
+        return $_ENV[$key];
     }
 
-    public function vars()
+    public function vars(): array
     {
         return $_ENV;
+    }
+
+    private function useDefaultEnv(): void
+    {
+        $this->configFile = dirname(__DIR__, 2) . DIRECTORY_SEPARATOR . '.env';
     }
 }
