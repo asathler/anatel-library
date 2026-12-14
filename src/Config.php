@@ -13,7 +13,7 @@ final readonly class Config
         $configFile = !empty($configFile) ? $configFile : $this->useDefaultEnv();
 
         if (! file_exists($configFile)) {
-            throw new \RuntimeException("The {$this->configFile} file not found.");
+            throw new \RuntimeException("The {$configFile} file not found.");
         }
 
         (new Dotenv())->load($configFile);
