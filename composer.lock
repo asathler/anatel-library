@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "56276f5331b2e3983b1ae9953f1a5595",
+    "content-hash": "5c6f9903d5a03ceff1eab1016b91616c",
     "packages": [
         {
             "name": "symfony/dotenv",
@@ -4287,7 +4287,7 @@
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
-        "php": "^8.1"
+        "php": "^8.2"
     },
     "platform-dev": {},
     "plugin-api-version": "2.9.0"
